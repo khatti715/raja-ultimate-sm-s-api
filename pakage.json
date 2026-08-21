@@ -1,0 +1,12 @@
+{
+  "name": "raja-ultimate-sm-s-api",
+  "version": "2.0.0",
+  "main": "api/boomber.js",
+  "scripts": {
+    "start": "vercel dev"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {}
+}
